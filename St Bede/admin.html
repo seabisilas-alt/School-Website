@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Draft editor for St Bede's High School website details.">
+  <title>Admin Draft Editor | St Bede's High School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header admin-header">
+    <a class="brand" href="index.html" aria-label="St Bede's High School home">
+      <img src="OIP.webp" alt="" class="brand-mark">
+      <span class="brand-copy"><strong>ST BEDE'S</strong><small>HIGH SCHOOL</small></span>
+    </a>
+    <a class="admin-return" href="index.html">Return to website <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="admin-heading section-wrap">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Website workspace</p>
+        <h1>School details,<br><em>your way.</em></h1>
+        <p>Edit the information below, add or remove entries, and export a copy of your draft.</p>
+      </div>
+      <div class="admin-heading-actions">
+        <span class="draft-badge"><span></span> Draft editor · no login</span>
+        <a class="admin-back-link" href="index.html">← View public website</a>
+      </div>
+    </section>
+    <section class="admin-notice section-wrap" aria-label="Draft editor information">
+      <span class="admin-notice-icon" aria-hidden="true">i</span>
+      <p><strong>Draft mode only.</strong> Changes are saved in this browser and can be exported as JSON. They do not update the public website yet. This editor has no login or access protection; connect a secure backend before using it for live updates.</p>
+    </section>
+    <section class="admin-toolbar section-wrap" aria-label="Draft actions">
+      <p id="save-status" role="status" aria-live="polite">Loading saved draft…</p>
+      <div>
+        <button class="admin-button admin-button-quiet" id="reset-draft" type="button">Reset draft</button>
+        <button class="admin-button admin-button-primary" id="export-draft" type="button">Export JSON <span aria-hidden="true">↓</span></button>
+      </div>
+    </section>
+    <form class="admin-editor section-wrap" id="admin-form" novalidate>
+      <div id="editor-sections"></div>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="index.html"><img src="OIP.webp" alt="" class="brand-mark"><span class="brand-copy"><strong>ST BEDE'S</strong><small>HIGH SCHOOL</small></span></a>
+      <p>Faith, learning and service.<br>A community with room to grow.</p>
+      <nav class="footer-nav" aria-label="Website navigation"><a href="index.html">Public website</a><a href="leadership.html">Learner leadership</a><a href="staff.html">Staff</a><a href="activities.html">Activities</a><a href="church.html">Church life</a></nav>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year></span> St Bede's High School</span><span>Admin draft editor · Not connected to live pages</span></div>
+  </footer>
+</body>
+</html>

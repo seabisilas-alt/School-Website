@@ -1,0 +1,103 @@
+{
+  "school": {
+    "description": "St Bede's High School is a Catholic school where education is shaped by faith, curiosity and care for one another.",
+    "founded": "2000",
+    "ranking": "",
+    "rankingYear": "",
+    "passRate": "",
+    "resultsYear": ""
+  },
+  "headBoy": {
+    "name": "",
+    "description": ""
+  },
+  "headGirl": {
+    "name": "",
+    "description": ""
+  },
+  "prefects": [
+    {
+      "name": "",
+      "description": ""
+    }
+  ],
+  "staff": [
+    {
+      "name": "",
+      "position": "Principal",
+      "subject": "",
+      "classes": "",
+      "description": ""
+    },
+    {
+      "name": "",
+      "position": "Head of Department",
+      "subject": "",
+      "classes": "Grades 8–9",
+      "description": ""
+    },
+    {
+      "name": "",
+      "position": "Teacher",
+      "subject": "",
+      "classes": "Grades 8–9",
+      "description": ""
+    }
+  ],
+  "churchLeaders": [
+    {
+      "role": "Father",
+      "name": "",
+      "description": ""
+    },
+    {
+      "role": "Brothers",
+      "name": "",
+      "description": ""
+    },
+    {
+      "role": "Sisters",
+      "name": "",
+      "description": ""
+    }
+  ],
+  "activities": [
+    {
+      "name": "Debate",
+      "description": ""
+    },
+    {
+      "name": "Sports",
+      "description": ""
+    },
+    {
+      "name": "Spelling Bee",
+      "description": ""
+    },
+    {
+      "name": "Drama",
+      "description": ""
+    },
+    {
+      "name": "Chess",
+      "description": ""
+    }
+  ],
+  "churchActivities": [
+    {
+      "name": "Bible study",
+      "description": "",
+      "schedule": ""
+    },
+    {
+      "name": "Wednesday choir practice",
+      "description": "",
+      "schedule": "Wednesdays"
+    },
+    {
+      "name": "Mass",
+      "description": "",
+      "schedule": ""
+    }
+  ]
+}
